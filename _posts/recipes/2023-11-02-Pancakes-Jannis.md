@@ -7,7 +7,7 @@ description: Fancy Dancy Pancakes. # Add post description
 tags: [MURICA, Canada, quick]
 img: /recipes/pancakes.jpeg
 #author_img: 2019-canada-SF/DSC03940-2.jpg # Add other picture to author box
-author: Vincent von Appen # Add name author (optional)
+author: Vinvapp
 ---
 
 # Rezept für Pancakes

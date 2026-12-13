@@ -7,7 +7,7 @@ description: Overview of all common recipes in my repertoire. # Add post descrip
 tags: []
 #img: 2019-canada-SF/DSC03995.jpg
 #author_img: 2019-canada-SF/DSC03940-2.jpg # Add other picture to author box
-author: Vincent von Appen # Add name author (optional)
+author: Vinvapp
 ---
 
 

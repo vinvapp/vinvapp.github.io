@@ -18,14 +18,12 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 
-title: My personal website - Vincent von Appen
+title: Vinvapp
 author:
-  name: Vincent von Appen
-  email: your-email@domain.com
+  name: Vinvapp
 description: >- # this means to ignore newlines until next key value
-  Write an awesome description for your new site here. You can edit this
-  line in _config.yml. It will appear in your document head meta (for
-  Google search results) and in your feed.xml site description.
+  Vinvapp – a collection of tried-and-tested recipes from friends,
+  family and the galley.
 show_excerpts: false # set to true to show excerpts on the homepage
 
 
@@ -48,21 +46,18 @@ url: "https://vinvapp.github.io" # the base hostname & protocol for your site, e
 #url: "" # the base hostname & protocol for your site, e.g. http://example.com
 
 # Author settings
-author: Vincent # add your name
-author-pic: vincent-face-1.jpg
+author: Vinvapp # add your name
 about-author: >- # this means to ignore newlines until next key value
-  My name is Vincent von Appen. I’m a student at TUM (currently 
-  taking a vacation semester) and travel enthusiasts who wants to 
-  share some of his stories.
-author-pic-professional: vincent-face-2.jpg
+  A collection of tried-and-tested recipes from friends, family and
+  the galley – most of them easy enough to cook on a boat.
 
 # Contact links
 email: # Add your Email address
 website: vinvapp.github.io/ # Add your website, do not add http://
-linkedin: falk-vincent-von-appen # Add your Linkedin handle
+#linkedin: # Add your Linkedin handle
 github: vinvapp # Add your Github handle
-facebook: vincent.vonapp # Add your Facebook handle
-instagram: vincentvonappen # Add your Instagram handle
+#facebook: # Add your Facebook handle
+#instagram: # Add your Instagram handle
 #phone: # Add your Phone number
 #twitter: '@artemsheludko_' # Add your Twitter handle
 #pinterest: # Add your Pinterest handle
@@ -71,7 +66,7 @@ instagram: vincentvonappen # Add your Instagram handle
 #mailchimp: # Add your MailChimp form identifier.
 
 # Disqus
-discus_identifier: mr-brown # Add your discus identifier
+#discus_identifier: mr-brown # Add your discus identifier
 
 # Tracker
 #analytics: # Google Analytics
@@ -113,7 +108,6 @@ plugins:
 
 include: 
   - _pages
-  - _posts/blog/
   - _posts/recipes/
 exclude:
   - .sass-cache/

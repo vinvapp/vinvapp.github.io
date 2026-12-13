@@ -7,7 +7,7 @@ description: Most bavarian recipe ever. # Add post description
 tags: [German, quick]
 img: /recipes/Obazda.jpg
 #author_img: 2019-canada-SF/DSC03940-2.jpg # Add other picture to author box
-author: Vincent von Appen # Add name author (optional)
+author: Vinvapp
 ---
 
 # Rezept für Obatzdn
