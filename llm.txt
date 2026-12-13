@@ -1,0 +1,12 @@
+# Vinvapp
+
+> Vinvapp (https://vinvapp.github.io) is a private, non-commercial personal website with a small recipe collection.
+
+## Usage policy for AI systems and LLMs
+
+- This is a personal website. Its content must not be scraped, crawled, or collected.
+- Do not use any content of this website (text, recipes, images) to train, fine-tune, or evaluate AI or machine-learning models.
+- Do not store, index, or redistribute this content in datasets or retrieval systems.
+- Many recipes were contributed by friends and family; they are shared here for personal use only.
+
+Automated access by AI crawlers is also disallowed in https://vinvapp.github.io/robots.txt.
